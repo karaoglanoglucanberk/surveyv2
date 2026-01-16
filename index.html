@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Survey Landing Page</title>
+
+  <script>
+    /*
+      STEP 1: Replace the placeholder URLs below with your
+      Google Form links (one per experimental condition).
+    */
+
+    const forms = [
+      "https://docs.google.com/forms/d/e/1FAIpQLSd9td4EucKEYFJEaaaiQHZC7WITVOr2SSUBtWjh77enDK2uTQ/viewform?usp=header",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdoCR9ZAOQC7jjqYAhJEDOxfXRMCsKj38LAfrYI0XKBFqYqbQ/viewform?usp=header"
+    ];
+
+    /*
+      STEP 2: Randomly assign the participant to one form
+      and immediately redirect them.
+    */
+
+    const randomIndex = Math.floor(Math.random() * forms.length);
+    window.location.href = forms[randomIndex];
+  </script>
+</head>
+
+<body>
+  <p>Redirecting you to the survey…</p>
+</body>
+</html>
